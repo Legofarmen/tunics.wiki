@@ -9,5 +9,5 @@ The information here appends the solarus documentation on quest data files and L
 Start by reading up on the following topics:
 * Game design concept: [[About]], [[Flowchart]] 
 * Development sections: [[Dungeon generation]], [[Glossary]], [[Assets]]
-* Development progress: [[Roadmap]], [[Issues]]  
+* Development progress: [[Roadmap]], [[Issues|https://github.com/Legofarmen/tunics/issues]]  
 * How to contribute:  [[Contribute]]
