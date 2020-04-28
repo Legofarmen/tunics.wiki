@@ -16,7 +16,7 @@ an item which the player has acquired in a earlier tier. |
  | [[Quest\|Dungeon generation]] | A set of rules for the tiers in a game |
  | [[Room\|Dungeon generation]] | A single room in a dungeon. A room is put together by components | 
  | [[Spatial_mask\|mask]]| Describes the size of a component |
- | [[Tileset]] | A collection of tiles; a .dat and two .png images |
+ | [[Tileset|Tilesets]] | A collection of tiles; a .dat and two .png images |
  | Treasure | Small or big chest. Can be an item, small key, big key, map or compass |
  | Treasure_obstacle | A treasure for which an item is needed to access | 
  | Treasure_open | A treasure which can be accessed without an item. can the the reward of a puzzle |
