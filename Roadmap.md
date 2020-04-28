@@ -1,45 +1,71 @@
+
 # Feature legend: 
 
   * todo
   * <del>Removed from milestone</del>
 
-# 0.4 
+# Feature backlog
+
+## Reward framework
+### Rewards
+  * Possible tilesets
+  * Possible music themes
+  * Possible enemies
+  * Possible combinations of tilesets, music and enemies
+  * Possible treasure items
+  * Possible puzzles, fillers, floors and carpet edges
+  * Achievements
+  * NPC events
+  * Cosmetic customization of hero, palettes for tunic, sword etc.
+  * Hero models, play as Zelda etc. 
+
+### Reward triggers 
+  * Complete tier without taking damage
+  * Complete game without taking damage
+  * Complete tier in time x
+  * Complete game in time x
+  * Reach tiers, in combination with above.
+
+# Named releases 
+
+## 0.4 
 Planned
 
-## Purpose
+### Purpose
 Introduce a new mapping for random tiles which will allow for multilayered rooms and more diversity within tilesets
 
-## Features 
+### Features 
   * Multilayered rooms
   * New tilesets
 
-# 0.3 
+## 0.3 
 Released
-## Purpose
+
+### Purpose
 Migration to Solarus 1.5.x
 
-## Features
+### Features
   * Small fixes
 
-# 0.2 
+## 0.2 
 Released
 
-## Purpose 
+### Purpose 
 Migration to Solarus 1.4.x
 
-## Features 
+### Features 
   * Numerous issues reolved by 1.4.x solarus
   * Easier editing with 1.4.x quest editor
   * Better debuging info
 
-# 0.1 
+## 0.1 
 Released
 
-## Purpose 
+### Purpose 
 Get user feedback on initial core functions and presentation of the game.
 The release will be public.
 
-#3 Features 
+### Features 
   * A title
   * Title screen including credits to Solarus
   * Engaging intro
@@ -55,4 +81,3 @@ The release will be public.
   * <del>Nice-looking bomb-obstacle treasures (like off-map rooms)</del>
   * Fairy rooms
   * Trap rooms
-
