@@ -4,6 +4,8 @@ All components have a [[mask]] which defines it's size and whether or not it can
 
 There is no limit to how many components or variants of components there can be, making it a good place to contribute. If you want to design components, please read the [[component design guidelines]] guidelines first.
 
+Added components are subject to [[Component review]]. Save time by doing this yourself as well.
+
 # File names 
 All file names must be lower-case. 
 
