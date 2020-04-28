@@ -1,3 +1,4 @@
-[[Development]]  
-[[Components]]  
-[[Obstacles]]
+### [[Contribute]]  
+### [[Development]]  
+### [[Components]]  
+### [[Component design guidelines]]
