@@ -15,7 +15,8 @@ Basically we welcome game designers, graphic designers and lua developers.
 
 Read up on our [[development]].
 
-Solarus Games' official video tutorials to the quest editor is also a good start. [[http://wiki.solarus-games.org/doku.php?id=video_tutorial]]
+Solarus Games' official video tutorials to the quest editor is also a good start:  
+[[http://wiki.solarus-games.org/doku.php?id=video_tutorial]]
 
 [[Component_design_guidelines]] is also a good start if you aim to design components.
 
@@ -24,12 +25,12 @@ Certain generation and gameplay variables can be set by manipulating the setting
 
 # Repository 
 
-The git repository is at https://github.com/Legofarmen/tunics 
+The git repository is at https://github.com/Legofarmen/tunics   
 The repository only contains the data folder, you need to add the solarus engine yourself.
 
 To clone the repository use: `git clone https://github.com/Legofarmen/tunics.git`
 
-Get git for windows here: [[http://git-scm.com/download/win]]\\ 
+Get git for windows here: [[http://git-scm.com/download/win]] 
 
 Learn git here: [[http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control]]
 
@@ -56,7 +57,8 @@ Smaller enhancement can be submitted for review as pull requests if the are poli
 
 ## Setup repositories
 
-First, create your own fork of https://github.com/Legofarmen/tunics.git. Find out your SSH clone URL - henceforth referred to as 'YOUR_FORK'.
+First, create your own fork of https://github.com/Legofarmen/tunics.git.  
+Find out your SSH clone URL - henceforth referred to as 'YOUR_FORK'.
 
 ### Configure git 
 
