@@ -18,7 +18,7 @@ Read up on our [[development]].
 Solarus Games' official video tutorials to the quest editor is also a good start:  
 [[http://wiki.solarus-games.org/doku.php?id=video_tutorial]]
 
-[[Component_design_guidelines]] is also a good start if you aim to design components.
+[[Component design guidelines]] is also a good start if you aim to design components.
 
 # Debugging
 Certain generation and gameplay variables can be set by manipulating the settings.dat. See [[settings.]]
