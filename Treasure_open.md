@@ -17,5 +17,5 @@ If the component is designed as a puzzle the component also requires pots and/or
   * Plots are placed as dynamic floor_pot tile which must be prefixed _pot__. No actual pots are placed in the map.
   * Blocks that are candidates for the switch should be placed as block entities with the appropriate pushable settings. Blocks should never be pullable. The block must be prefixed _block__ 
  
-and
-  * A walkable switch named _switch_ must be placed in the corner of the map.
+The map also needs:
+  * A walkable switch which must be named switch. Place it in the corner of the map, the helper will position it.
