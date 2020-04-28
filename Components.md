@@ -53,7 +53,7 @@ There are some tiered items for which a high level item overcomes a low level it
   * Silver and gold glove (not implemented)
   * Lamp and fire rod (not implemented)
 
-Read more: [[obstacle]]
+Read more: [[obstacles]]
 
 ## Fillers 
 
