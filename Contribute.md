@@ -13,7 +13,7 @@ Basically we welcome game designers, graphic designers and lua developers.
 
 # Getting started 
 
-Read up on our [[development]].
+Read up on our [[development|home]].
 
 Solarus Games' official video tutorials to the quest editor is also a good start:  
 [[http://wiki.solarus-games.org/doku.php?id=video_tutorial]]
