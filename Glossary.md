@@ -11,10 +11,10 @@ an item which the player has acquired in a earlier tier. |
  | Game | A number of tiers equal to the number of implemented items. A full game starts with the intro and ends with the end cutscene. | 
  | Item | An equipment item needed to overcome an obstacle |
  | [[Mask]] | A 6-digit part of a component ID. Composed of door mask and spatial mask. Describes the size and properties of a component |
- | [[Obstacle]] | A puzzle which for which the player needs an item to overcome |
+ | [[Obstacle|Obstacles]] | A puzzle which for which the player needs an item to overcome |
  | Puzzle | A puzzle which needs to be solved to progress through a rooms |
- | [[Quest\|dungeon_generation]] | A set of rules for the tiers in a game |
- | [[Room\|dungeon_generation]] | A single room in a dungeon. A room is put together by components | 
+ | [[Quest\|Dungeon generation]] | A set of rules for the tiers in a game |
+ | [[Room\|Dungeon generation]] | A single room in a dungeon. A room is put together by components | 
  | [[Spatial_mask\|mask]]| Describes the size of a component |
  | [[Tileset]] | A collection of tiles; a .dat and two .png images |
  | Treasure | Small or big chest. Can be an item, small key, big key, map or compass |
