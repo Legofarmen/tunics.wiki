@@ -14,7 +14,7 @@ Read more: [[Dungeon generation]]
 
 # Components 
 Components are what makes out the contents of a room. Components are selected based on its type, direction and [[mask]].  
-Read more: [[components]]
+Read more: [[Components]]
 
 # Tilesets 
 Tilesets determine the look of a dungeon.  
@@ -27,8 +27,8 @@ There are six "families" which makes up the look, regardless of the color palett
   * Ganon's tower
   * Ice
 
-Read more: [[tileset]]
+Read more: [[Tileset]]
 
 # Enemies 
 
-Read more: [[enemy]]
+Read more: [[Enemy]]
