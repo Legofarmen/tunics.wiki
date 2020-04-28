@@ -1,5 +1,3 @@
-
-
 _**Tunics!**_ is a [roguelike-like]([https://en.wikipedia.org/wiki/Roguelike)action role playing game based of the look and mechanics of The legend of Zelda – A link to the past for SNES.
 
 It's a tier-based action RPG where you progress through an endless line of dungeons, each generated randomly.
@@ -31,4 +29,6 @@ _Tunics!_ will give you a new, unique Zelda adventure whenever you want it.
 This wiki serves as an information portal about the game as well as the documentation for developers.   
 Interested in helping out? Check out these articles: [[contribute]] and [[development]]
 
+[[img/screen10.png]]  [[img/screen6.png]] 
+ 
 
