@@ -2,7 +2,7 @@ This is a glossary for developers
 
  | Term | Meaning |
  | --- | --- |
- | [[Component]] | Small parts of of content which are put together to form rooms |
+ | [[Component\|components]] | Small parts of of content which are put together to form rooms |
  | Direction | A property for obstacles and part of the component ID, indicates which for directions the obstacle component can be used |  
  | [[Door mask\|mask]] | Describes a components relation to the doors in a room |
  | [[Dungeon generation]] | A tier or level generated from properties from quest. Made up of rooms |
