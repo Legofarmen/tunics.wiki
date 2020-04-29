@@ -39,7 +39,7 @@ The room is then populated in the following order:
   - Doors
   - Obstacles
   - Treasures
-  - Puzzles and obstacles for already acquired items
+  - Puzzles and obstacles for items acquired in earlier tiers
   - Fillers
 
 Among the components of a certain type, one of those whose direction, door mask and spatial mask fits is randomly selected.
