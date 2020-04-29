@@ -12,5 +12,4 @@ Start by reading up on the following topics:
 * Development progress: [[Roadmap]], [[Issues|https://github.com/Legofarmen/tunics/issues]]  
 * How to contribute:  [[Contribute]]
 
-[[img/logo_heart.png]]
 
