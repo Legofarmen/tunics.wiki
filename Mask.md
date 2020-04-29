@@ -66,7 +66,7 @@ This obstacle_hookshot_north_250777 covers the whole room and does not allow for
 
 ***
 
-This obstacle_hookshot_north_20077 also covers the whole room but allows for doors in all directions. Only the door made unreachable by the obstacle is added to the door mask.
+This obstacle_hookshot_north_200777 also covers the whole room but allows for doors in all directions. Only the door made unreachable by the obstacle is added to the door mask.
 
 [[img/mask_000777.png]]
 
