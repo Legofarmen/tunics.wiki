@@ -1,6 +1,6 @@
 ## This documentation in this wiki is currently being reworked to fit the upcoming 0.4 release and may not be reliable until 0.4 launches.
 
-The game is being developed by three people who all probably have better things to do.
+The game is being developed by people who all probably have better things to do.
 
 This wiki serves as the full documentation of the game and its assets. If you are curious or even better, if you want to contribute, fell free to browse. 
 
