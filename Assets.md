@@ -27,7 +27,7 @@ There are six "families" which makes up the look, regardless of the color palett
   * Ganon's tower
   * Ice
 
-Read more: [[Tileset]]
+Read more: [[Tilesets]]
 
 # Enemies 
 
